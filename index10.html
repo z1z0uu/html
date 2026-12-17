@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Атрибути Посилань (Етап 10)</title>
+</head>
+<body>
+    <h1>Детальний Розбір Атрибутів &lt;a&gt;</h1>
+
+    <h2>Посилання у Новій Вкладці та Підказка</h2>
+    <p>
+        <a href="https://google.com" target="_blank" title="Перехід на головну сторінку Google у новій вкладці.">
+            Перейти на Google
+        </a>
+        (Використовуємо <strong>target="_blank"</strong> та <strong>title</strong>)
+    </p>
+
+    <h2>поосилання для E-mail</h2>
+    <p>
+        <a href="mailto:support@example.com?subject=Питання%20щодо%20HTML%20конспекту">
+            Написати нам листа
+        </a>
+        (Використовуємо протокол <strong>mailto:</strong>)
+    </p>
+
+    <h2>посилання для завантаження</h2>
+    <p>
+        <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" download="Конспект_уроку_PDF.pdf">
+            Завантажити Приклад PDF
+        </a>
+        (Використовуємо атрибут <strong>download</strong>)
+    </p>
+
+    <!-- ЕКСПЕРИМЕНТИ: інші сайти, mailto з cc і body, посилання на сусідній файл, якір всередині сторінки -->
+    <h2>мої експерименти</h2>
+    <p>
+        <a href="https://uk.wikipedia.org" target="_blank" title="Українська Вікіпедія">Вікіпедія</a> |
+        <a href="https://github.com" target="_blank" title="GitHub">GitHub</a>
+    </p>
+    <p>
+        <a href="mailto:teacher@example.com?cc=friend@example.com&subject=Завдання%20HTML&body=Доброго%20дня!%20Надсилаю%20виконане%20завдання.">
+            Лист викладачу (з копією та текстом)
+        </a>
+    </p>
+    <p><a href="index.html">← Повернутись на головну сторінку</a></p>
+    <p><a href="#bottom">Перейти вниз сторінки (якір)</a></p>
+    <div style="height: 600px;"></div>
+    <p id="bottom">Це кінець сторінки (елемент з id="bottom").</p>
+
+    <hr>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додавання Зображень (Етап 11)</title>
+</head>
+<body>
+    <h1>Вбудовування Зображення (&lt;img&gt;)</h1>
+
+    <h2>Зображення, що відображається:</h2>
+    <img
+        src="https://placehold.co/400x250/008080/FFFFFF/png?text=HTML+IMAGE"
+        alt="Геометричний прямокутник з написом HTML IMAGE"
+        width="400"
+        height="250"
+        style="border: 3px solid teal; border-radius: 5px; display: block;"
+    >
+
+    <h2>Перевірка alt-тексту:</h2>
+    <img
+        src="неіснуючий_шлях.jpg"
+        alt="Це альтернативний текст, який ви бачите, коли зображення не завантажилось."
+        width="300"
+        height="150"
+        style="border: 3px solid #FF4500; border-radius: 5px; display: block; margin-top: 20px;"
+    >
+    <p>
+        Якщо ви бачите рамку з текстом всередині, це означає, що атрибут <strong>alt</strong> спрацював правильно.
+    </p>
+
+    <!-- ЕКСПЕРИМЕНТИ: розмір 400x250, інші кольори/тексти, зображення-посилання, округле зображення -->
+    <h2>Мої експерименти</h2>
+    <img
+        src="https://placehold.co/200x200/FF4500/FFFFFF/png?text=Круг"
+        alt="Червоно-оранжевий квадрат з написом Круг"
+        width="200"
+        height="200"
+        style="border-radius: 50%; border: 4px solid navy;"
+    >
+    <p>
+        Зображення як посилання:
+        <a href="https://placehold.co" target="_blank">
+            <img src="https://placehold.co/150x60/800080/FFFF00/png?text=Click" alt="Фіолетова кнопка Click" width="150" height="60">
+        </a>
+    </p>
+    <p>Зображення з неправильним доменом (placehold.c): </p>
+    <img src="https://placehold.c/300x100.png" alt="Тут мало бути зображення, але домен вказано неправильно" width="300" height="100" style="border: 2px dashed gray;">
+
+    <hr>
+</body>
+</html>
